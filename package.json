@@ -17,7 +17,7 @@
   "author": "kowasaur",
   "type": "module",
   "dependencies": {
-    "@11ty/eleventy": "^3.1.5"
+    "@11ty/eleventy": "^3.2.0"
   },
   "devDependencies": {
     "@shopify/prettier-plugin-liquid": "^1.10.2",
